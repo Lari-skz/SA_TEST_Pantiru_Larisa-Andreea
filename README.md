@@ -75,4 +75,14 @@ Merge conflict is when you change a line in let's say feature-name branch that a
 
 
 .gitignore is the command we use when we want git to ignore all the 
+{ 
+RIGHT ANSWER SHOULD BE SOMETHIK LIKE THIS :
+>>>>> 
+git ignore is used to avoid commit large files like node modules , logs from localhost , or to avoid commiting sensitive data like api keys , password , environment variables 
+>>>>>>>
+}
+
+-------------------
+| WELL DONE: 9/10  |
+-------------------
 
