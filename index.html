@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniLight</title>
+
+    <!-- Tailwind CSS v4.1 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+    <style type="text/tailwindcss">
+        @theme {
+          
+        }
+
+        @layer components {
+  .card {
+    background-color: var(--color-white);
+    border-radius: var(--radius-lg);
+    padding: --spacing(10);
+  }
+}
+
+    </style>
+</head>
+
+<body>
+    <header class="flex bg-indigo-500">
+        <nav class="flex">
+            <ul class="inline-flex justify-around gap-10 ">
+                <li class="w-14 flex-none box-border size-12  p-2 "><img src="coffee.png"></li>
+                <li class="w-64 flex-1 hover:bg-fuchsia-300 "><a href="#">Home</a></li>
+                <li class="w-32 flex-1 hover:bg-orange-300"><a href="#">About</a></li>
+                <li class="w-32 flex-1 hover:bg-green-300"><a href="#footer">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <hero class="">
+            <div class="flex justify-between gap-15 bg-fuchsia-100">
+                <div class="order-1">Are you a student?</div>
+                <div class="order-2">Do you find it hard to manage your time and tasks?</div>
+                <div class="order-3">Me too! But this website is exactly what you and I need!</div>
+            </div>
+            <a href="#">Visit our Instagram!</a>
+        </hero>
+        <!--A section displaying 6 services/products in card format-->
+        <section class="felx-1">
+            <div>
+                <h1 class="flex">Despre UniLife</h1>
+                <p class="flex-none">UniLife este o aplicație web dezvoltată de către<br>
+                    echipa StudInfo3. Scopul acestei aplicații este de <br>
+                    a veni în ajutorul studenților și de a le ușura viața<br>
+                    de student. <br><br>
+                    Aplicația web conține un instrument de <br>
+                    cumpărături, care îi permite utilizatorului să<br>
+                    găsească un produs de care are nevoie la cel mai<br>
+                    bun preț și totodată și la magazinele din apropiere.<br><br>
+                    Un alt instrument este calendarul studentului,<br>
+                    unde utilizatorul poate adăuga în calendar orarul <br>
+                    său și alte evenimente cum ar fi teste, proiecte,<br>
+                    examene. În plus aplicația web oferă multe alte <br>
+                    instrumente.<br></p>
+            </div>
+        </section>
+
+        <!--Cards-->
+        <section class="flex-col bg-fuchsia-300 justify-between gap-5">
+            <div class="card rounded-30 bg-fuchsia-300">
+                <img src="larisa.jpg" alt="Author" width="200" />
+                <div class="content">
+                    <p>
+                        Hi! I am Larisa, and I made this website because just like you, <br>
+                        I strugle with time management as a student.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card rounded-30 bg-fuchsia-200">
+                <img src="app.png" alt="project" width="200" />
+                <div class="content">
+                    <p>
+                        Here it goes, our journey begins now!
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+    <footer id"footer">
+        <a href="contact.html">Contact me!</a>
+        <small>
+            <p>@Lunos | Made with coffee and curiosity. All Rights Reserved.</p>
+        </small>
+    </footer>
+</body>
+
+</html>
