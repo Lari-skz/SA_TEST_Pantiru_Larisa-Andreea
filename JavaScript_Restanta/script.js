@@ -30,9 +30,8 @@ function logToPage(message, type = 'log') {
 //          isEven(7) should return false
 
 // TODO: Write your isEven arrow function here:
-
-
-
+//HERE IS THE CODEE!
+const isEven = num => num % 2 === 0;   
 
 // Test for Question 17
 document.getElementById('checkEvenBtn').addEventListener('click', () => {
@@ -66,8 +65,11 @@ document.getElementById('checkEvenBtn').addEventListener('click', () => {
 
 // TODO: Write your event listener code here:
 
+const button = document.getElementById('submitBtn');
 
-
+button.addEventListener("click", (event) => {
+    console.log("The Submit button was clicked.");
+});
 
 // ============================================
 // QUESTION 19: Async/Await & Fetch
@@ -82,7 +84,7 @@ document.getElementById('checkEvenBtn').addEventListener('click', () => {
 
 async function getUsers() {
     // Write your code here:
-
+  
 
 
 
